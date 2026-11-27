@@ -4,7 +4,7 @@ html, body, * {
     font-size: 34px;
     font-style: italic;
     text-shadow: #bbb6b4 3px 1px 4px;
-    align-content: middle;
+    align-content: center;
 }
 
 /* Ensure form elements inherit the font and style (explicit) */
