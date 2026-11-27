@@ -28,6 +28,7 @@ button:hover {
 body {
     margin: 10;
     padding: 0;
+    text-align: center;
     background-color: #1d1e29; /* #0f123a */
     display:flex;
   flex-direction: column;
@@ -36,6 +37,44 @@ body {
   background-image: url('/images/infoheader.jpg');
   background-size: cover;
   background-blend-mode: soft-light;
+}
+
+.content-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: min(900px, calc(100% - 48px));
+  margin: 24px auto;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid rgba(235, 230, 230, 0.3);
+  border-radius: 16px;
+  background: rgba(29, 30, 41, 0.78);
+}
+
+.content-panel::before {
+  position: absolute;
+  z-index: -1;
+  inset: -16px;
+  content: "";
+  background: url("head.jpg") center / cover no-repeat;
+  filter: blur(12px);
+  opacity: 0.55;
+}
+
+.release-image {
+  display: block;
+  max-width: 100%;
+  max-height: 50vh;
+  margin: 0 auto;
+}
+
+.release-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin-top: 24px;
 }
 
 /* Responsive layout - makes a two column-layout instead of four columns */
